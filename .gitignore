@@ -1,0 +1,30 @@
+# Eclipse
+.metadata/
+*.tmp
+*.bak
+*.swp
+.project
+.classpath
+.settings/
+.idea/
+*.iml
+
+# Maven
+/target/
+/pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+.release/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDE / Tools
+.vscode/
+
+# Spring Boot devtools - don't commit generated files
+spring-boot-devtools.properties
